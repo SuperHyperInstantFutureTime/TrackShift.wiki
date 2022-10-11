@@ -6,11 +6,13 @@ Back-End
 
 Copyright
 
+Digital Service Provider (DSP)
+
 Distribution
 
 Distribution Statement
 
-Digital Service Provider (DSP)
+Distributor
 
 Front-End
 
