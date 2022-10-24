@@ -20,9 +20,11 @@ Label
 
 Performing Rights Organisation (PRO)
 
+PPL
+
 Product
 
-PRS
+PRS (Performing Rights Society)
 
 Publisher
 
