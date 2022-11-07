@@ -41,13 +41,15 @@ Oh, and by the way, Github Actions now runs the tests each time there's a commit
 
 (Quick break)
 
-1300: I want to dive straight into adding value to the software, so I'm going to start writing some tests for the `PRSStatementUpload`, to drive the feature of creating a track amount aggregation.
+1320: I want to dive straight into adding value to the software, so I'm going to start writing some tests for the `PRSStatementUpload`, to drive the feature of creating a track amount aggregation.
 
 Something I want to note here for another time is that I'm going to purposefully write some re-usable code directly into the PRS-specific implementation. It's probably accurate to say that all Upload types will have functions like `getTotalUsage()`, but until I get to the implementation of the other upload types, I don't want to think about it... so it's all going in the PRS class for now.
 
-1310: After a bit of planning, I have some questions that I'm going to run by Biff:
+1330: After a bit of planning, I have some questions that I'm going to run by Biff:
 
 1. Within a single statement, each track can be listed in different currencies. How should this be aggregated?
 2. Within a single statement, one track can have different usages with a varied Share amount. Should this be taken into account when calculating? If so, does a usage line with 50% share and 0.01 Amount get calculated to 0.005 Amount, or is the 0.01 already taking into account the share?
 
 I just had a chat with Biff and the answers to the above questions make everything really simple: The currency field is misleading - all values in "amount" are always in GBP. The currency just means which currency was used by PRS to invoice in. The Share field indicates what the Amount field is a share of - so the amount is always the amount made by the artist, after calculating the share, in the artist's local currency.
+
+1340: [Test: Getting the usage total of a PRS statement](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/9d80cbc31eb7d93ced9d02e920b4b1511436dad5/test/phpunit/Upload/PRSStatementUploadTest.php#L7-L26).
