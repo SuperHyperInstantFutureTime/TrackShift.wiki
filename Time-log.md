@@ -34,3 +34,5 @@ The first thing a User of the system can do is upload one or more files, so thes
 [This is the simplest possible way to satisfy the first test](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/4b82b3c47360964037598a46afd744286ddbd147/class/Upload/UploadManager.php#L5-L7). It just returns an UnknownUpload, no matter what. But the test passes, so next up I've got to flesh out the functionality so it _can_ detect a type of upload.
 
 Oh, and by the way, Github Actions now runs the tests each time there's a commit: https://github.com/SuperHyperInstantFutureTime/Trackshift/actions/runs/3410359570 - Behat tests will come when there's web interactivity to play with.
+
+[The second test uses a known PRS CSV header format](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/f2badb005711397dfa454d7281b239114cf8203c/test/phpunit/UploadManagerTest.php#L23-L34) and require a little bit of _real_ implementation... but I've got to remember to not add any complexity, and only do the bare minimum to satisfy the test.
