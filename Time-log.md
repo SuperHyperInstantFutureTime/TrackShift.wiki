@@ -4,15 +4,27 @@ Three categories of time tracking:
 + planning/thinking - individual, on topic planning sessions.
 + business/development - progressing the business or developing code.
 
-Richard
-=======
 
-+ 6/10/2022: 3h pub - kick off meeting to plan how to break this project down to bring real value as a side project
-+ 1/11/2022: 3h pub - planning the first piece of concrete code to develop
+# 6/10/2022
 
-Greg
-====
+3h pub @g105b @richardbirkin
 
-+ 6/10/2022: 3h pub - kick off meeting to plan how to break this project down to bring real value as a side project
-+ 1/11/2022: 3h pub - planning the first piece of concrete code to develop
-+ 7/11/2022: ?? development - ??
+Kick off meeting to plan how to break this project down to bring real value as a side project.
+
+
+# 1/11/2022
+
+3h pub @g105b @richardbirkin
+
+Planning the first piece of concrete code to develop.
+
+# 7/11/2022
+
+??h @g105b
+
+1200: set up a new project and lay out the skeleton file structure for the first tests.
+1215: class planning.
+
+The first thing to do is figure out a general class structure for the most basic functionality. Because the app is going to support anonymous users, we should have the concept of a "User" in the system, but for now that'll just be a randomised ID. The plan for authentication will be to use [Authwave](http://github.com/Authwave), which will also just provide the app with a randomised ID, so the code won't need to be adapted for adding authentication.
+
+The first thing a User of the system can do is upload one or more files, so these files need to be represented by a class. The type of file they upload can be anything, and it's the job of the app to understand the context of what's just been uploaded, so the `Upload` class needs to be abstract, extended by concrete classes such as `PRSStatementUpload` or `UnknownUpload`. This is the first thing that can be tested, so I'll make a start now and cover this functionality within an `UploadManager` class.
