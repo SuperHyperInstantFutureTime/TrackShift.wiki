@@ -61,3 +61,5 @@ Break: 30m
 1425: The last bit of functionality I need to implement now is to aggregate the usages by their song title, [so here's the test for that](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/d8914973168c62f25af242e41420b31ab5714202/test/phpunit/Upload/PRSStatementUploadTest.php#L28-L50).
 
 1450: The aggregations are now adding up nicely. The last bit of test driven functionality I'd like to do today is to iterate over the aggregations, then I'll drop this into an HTML table and hook up the upload of a real file. Let's see if I can do this before half past.
+
+1515: [I've added an Iterator to the Aggregation class](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/ddeb5bacf15c006a5fa77579080cc92a74637eb1/test/phpunit/Usage/AggregationTest.php#L11-L55) that allows an Aggregation to list out all of its usages, collated by a single property (e.g. all usages for one track name). Next up: web interface.
