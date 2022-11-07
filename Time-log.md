@@ -20,7 +20,7 @@ Planning the first piece of concrete code to develop.
 
 # 7/11/2022
 
-??h @g105b
+2h @g105b
 
 1200: set up a new project and lay out the skeleton file structure for the first tests.
 1215: class planning.
@@ -63,3 +63,11 @@ Break: 30m
 1450: The aggregations are now adding up nicely. The last bit of test driven functionality I'd like to do today is to iterate over the aggregations, then I'll drop this into an HTML table and hook up the upload of a real file. Let's see if I can do this before half past.
 
 1515: [I've added an Iterator to the Aggregation class](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/ddeb5bacf15c006a5fa77579080cc92a74637eb1/test/phpunit/Usage/AggregationTest.php#L11-L55) that allows an Aggregation to list out all of its usages, collated by a single property (e.g. all usages for one track name). Next up: web interface.
+
+1540: [The most basic and hacky web interface possible](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/121fca13e097cae84a186b57b1f217e776266611/page/index.php#L11), quick demo:
+
+![Demo of first Trackshift prototype](https://user-images.githubusercontent.com/358014/200354073-a103ef4c-1bd3-4bf7-894a-8504c4f3180b.gif)
+
+The code that represents the logic of the system has been developed from the tests first, which massively helps keep things simple and fast to prototype. The index.php code linked above is really hacky for now, just to visualise something, and contains a bit of its own logic (like sorting by amount, for example), but in time I will refactor it to only call the functions within the classes that are already tested.
+
+That's enough for today. Will catch up with Biff soon.
