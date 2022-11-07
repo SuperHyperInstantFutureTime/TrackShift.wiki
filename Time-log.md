@@ -39,7 +39,7 @@ Oh, and by the way, Github Actions now runs the tests each time there's a commit
 
 1245: [The PRS statement detection is simple](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/16332357bc3312ab59736f0a382882a31e31db82/class/Upload/UploadManager.php#L10) - it checks whether the file is a CSV, and if so, it checks for some known column headers.
 
-(Quick break)
+Break: 20m
 
 1320: I want to dive straight into adding value to the software, so I'm going to start writing some tests for the `PRSStatementUpload`, to drive the feature of creating a track amount aggregation.
 
@@ -53,3 +53,9 @@ Something I want to note here for another time is that I'm going to purposefully
 I just had a chat with Biff and the answers to the above questions make everything really simple: The currency field is misleading - all values in "amount" are always in GBP. The currency just means which currency was used by PRS to invoice in. The Share field indicates what the Amount field is a share of - so the amount is always the amount made by the artist, after calculating the share, in the artist's local currency.
 
 1340: [Test: Getting the usage total of a PRS statement](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/9d80cbc31eb7d93ced9d02e920b4b1511436dad5/test/phpunit/Upload/PRSStatementUploadTest.php#L7-L26).
+
+Break: 30m
+
+1420: The total is now getting extracted for PRS statements. To get the basics working, I implemented basic `Money` and `Usage` classes, which will need to be tested separately when we come to it, but PHPUnit remind me to do it be complaining about the classes not having 100% test coverage.
+
+1425: The last bit of functionality I need to implement now is to aggregate the usages by their song title, [so here's the test for that](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/d8914973168c62f25af242e41420b31ab5714202/test/phpunit/Upload/PRSStatementUploadTest.php#L28-L50).
