@@ -38,3 +38,14 @@ Oh, and by the way, Github Actions now runs the tests each time there's a commit
 1235: [The second test uses a known PRS CSV header format](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/f2badb005711397dfa454d7281b239114cf8203c/test/phpunit/UploadManagerTest.php#L23-L34) and require a little bit of _real_ implementation... but I've got to remember to not add any complexity, and only do the bare minimum to satisfy the test.
 
 1245: [The PRS statement detection is simple](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/16332357bc3312ab59736f0a382882a31e31db82/class/Upload/UploadManager.php#L10) - it checks whether the file is a CSV, and if so, it checks for some known column headers.
+
+(Quick break)
+
+1300: I want to dive straight into adding value to the software, so I'm going to start writing some tests for the `PRSStatementUpload`, to drive the feature of creating a track amount aggregation.
+
+Something I want to note here for another time is that I'm going to purposefully write some re-usable code directly into the PRS-specific implementation. It's probably accurate to say that all Upload types will have functions like `getTotalUsage()`, but until I get to the implementation of the other upload types, I don't want to think about it... so it's all going in the PRS class for now.
+
+1310: After a bit of planning, I have some questions that I'm going to run by Biff:
+
+1. Within a single statement, each track can be listed in different currencies. How should this be aggregated?
+2. Within a single statement, one track can have different usages with a varied Share amount. Should this be taken into account when calculating? If so, does a usage line with 50% share and 0.01 Amount get calculated to 0.005 Amount, or is the 0.01 already taking into account the share?
