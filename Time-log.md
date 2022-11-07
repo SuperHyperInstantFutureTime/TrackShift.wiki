@@ -66,7 +66,7 @@ Break: 30m
 
 1540: [The most basic and hacky web interface possible](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/121fca13e097cae84a186b57b1f217e776266611/page/index.php#L11), quick demo:
 
-![Demo of first Trackshift prototype](https://user-images.githubusercontent.com/358014/200354073-a103ef4c-1bd3-4bf7-894a-8504c4f3180b.gif)
+![Demo of first Trackshift prototype](https://user-images.githubusercontent.com/358014/200356086-f837608f-2a56-46b8-aa19-6fb45341ffce.gif)
 
 The code that represents the logic of the system has been developed from the tests first, which massively helps keep things simple and fast to prototype. The index.php code linked above is really hacky for now, just to visualise something, and contains a bit of its own logic (like sorting by amount, for example), but in time I will refactor it to only call the functions within the classes that are already tested.
 
