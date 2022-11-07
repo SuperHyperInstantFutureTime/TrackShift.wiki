@@ -20,7 +20,7 @@ Planning the first piece of concrete code to develop.
 
 # 7/11/2022
 
-2h @g105b
+3h @g105b
 
 1200: set up a new project and lay out the skeleton file structure for the first tests.
 1215: class planning.
