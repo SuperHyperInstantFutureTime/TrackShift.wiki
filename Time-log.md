@@ -59,3 +59,5 @@ Break: 30m
 1420: The total is now getting extracted for PRS statements. To get the basics working, I implemented basic `Money` and `Usage` classes, which will need to be tested separately when we come to it, but PHPUnit remind me to do it be complaining about the classes not having 100% test coverage.
 
 1425: The last bit of functionality I need to implement now is to aggregate the usages by their song title, [so here's the test for that](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/d8914973168c62f25af242e41420b31ab5714202/test/phpunit/Upload/PRSStatementUploadTest.php#L28-L50).
+
+1450: The aggregations are now adding up nicely. The last bit of test driven functionality I'd like to do today is to iterate over the aggregations, then I'll drop this into an HTML table and hook up the upload of a real file. Let's see if I can do this before half past.
