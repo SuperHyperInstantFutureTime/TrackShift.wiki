@@ -29,7 +29,21 @@ In some cases there are two distributions. e.g. Online royalties only. If this o
 
 ### Usage Narrative
 
+A text string that gives us detail on the source of the revenue. When paired with **Usage Summary**, this tells us where and how the tune was used.
+
+e.g. _Alliance Deezer France Limited Download / On Demand Streaming Service Single_
+
+tells us that the revenue came from a stream (streamed on demand and temporarily downloaded for that purpose) of the single tune on Deezer France.
+
+e.g. _German (GEMA) General & Broadcasting_
+
+tells is that the revenue came from a television broadcast in Germany. If the same programme was streamed on demand, the narrative would appear as _German (GEMA) Online_
 
 
+**Usage Summary**
 
+One of a selection of categories that describes how a tune was used in order to generate the revenue for the row. 
 
+e.g. Online, Overseas, Music Supply Services, Radio, Television.
+
+Complete list and definitions TBD.
