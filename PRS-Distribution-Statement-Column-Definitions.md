@@ -40,7 +40,7 @@ e.g. _German (GEMA) General & Broadcasting_
 tells is that the revenue came from a television broadcast in Germany. If the same programme was streamed on demand, the narrative would appear as _German (GEMA) Online_
 
 
-**Usage Summary**
+### Usage Summary
 
 One of a selection of categories that describes how a tune was used in order to generate the revenue for the row. 
 
