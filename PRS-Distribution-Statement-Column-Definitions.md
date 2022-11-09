@@ -176,4 +176,64 @@ This needs verifying.
 
 ### ISWC
 
+International Standard Musical Work Code
 
+e.g. T9212482809
+
+An internationally recognised reference number for the identification of musical works.
+
+### WID
+
+No idea. But it's unusally the same as the **Tunecode**.
+
+### Catalogue Number
+
+e.g. 5UFZXWYVJU4BKXIXKI1XXJ
+
+TBC
+
+### Invoice Number
+
+e.g. 452872
+
+Presumably an internal reference for PRS, referring to the invoice they sent to the company that notifies them of royalties owed.
+
+### Currency
+
+e.g. GBP, EUR
+
+Refers to the currency of the **Invoice**
+
+### Works Share Transfer From
+
+e.g. 1.119
+
+An amount in GBP that was paid in the past.
+
+**NOTE: Rows with data in the following columns will show empty data for Amount (performance revenue)**
+
+### Works Share Transfer To
+
+e.g. 0.69
+
+An amount in GBP that is the new adjusted payment. 
+
+**NOTE: Total of the rows in this column + Amount (performance revenue) = the amount the user receives in their bank account.**
+
+### Old Share
+
+e.g. 100
+
+A percentage share of the Work that has been changed.
+
+### New Share
+
+e.g. 50
+
+A percentage share of the Work that has been updated from a previous row where the % or amount was different.
+
+### Adjustment Reason
+
+e.g. _Fixed Point Reconcilitation_
+
+A note about why they share was changed. Assuming these explanations are template and refer to something complicated we'll probably uncover later.
