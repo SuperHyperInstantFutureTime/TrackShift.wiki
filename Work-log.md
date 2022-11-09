@@ -117,3 +117,5 @@ The new `Statement` object will have a `clear()` function that will delete all o
 1900: Functionality is complete, now to test it in a web browser.
 
 [Here's the first new Behat test](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/3a4d2e1880921a076cc2705e99eba3ed74e5c274/test/behat/features/upload-prs.feature#L6-L12)
+
+1905: [Here's the implementation](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/a212c92617ccb27463741e5349121e1a95a6d47c/page/index.php#L78-L89)
