@@ -1,6 +1,6 @@
 ### Record Number
 
-The row number of the data within this Statement. 
+The row number of the Performance data within this Statement. 
 
 ### CAE Number
 
@@ -58,7 +58,7 @@ The title of the tune as registered with PRS. e.g. _Dead Beat_
 
 ### Amount (performance revenue)
 
-Amount earned for the performance of the <work title> detailed in this row. Given in £ for GBP. Often fractions of pence e.g. _0.0224_
+Amount earned for the Performance of the <work title> detailed in this row. Given in £ for GBP. Often fractions of pence e.g. _0.0224_
 
 Note: The amount here has no currency, but it is assumed that it is the currency which the user gets paid in since the total of this column matches with the amount that hits the user's bank account.
 
@@ -70,3 +70,24 @@ The **Amount** is given to the **User** for this **Share** of the **Work**.
 
 e.g. if the Amount is £1.00 for a 50% Share, then the total earned from that Usage would be £2.00, and the other £1.00 would appear on the royalty statement of whoever owns the other 50%. 
 
+### Perf Start Date
+
+DD/MM/YYYY
+
+When the performance took place. 
+
+For a gig, this would be the date of the gig. 
+For a television usage, it would be the date of the broadcast. 
+For online streaming, e.g. Spotify, it would be the start of the reporting period.
+
+### Perf Close Date
+
+DD/MM/YYYY
+
+When the performance ended.
+
+For a gig this would be the same as the start date. 
+For a television usage it would be the same as the start date (maybe unless the programme started before midnight and ended after)
+For online streaming it would the the close of the reporting period. 
+
+### Prod Header
