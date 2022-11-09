@@ -106,9 +106,9 @@ Here is the first Behat test: https://github.com/SuperHyperInstantFutureTime/Tra
 
 For now, I need to actually add some value: I'm going to make it add multiple PRS statements. Here's a checklist:
 
-+ [ ] Add a "clear" button to the webpage, to wipe out anything you've already uploaded.
-+ [ ] Allow a new upload to combine with the existing uploads.
-+ [ ] Allow uploading multiple files at once.
++ [x] Add a "clear" button to the webpage, to wipe out anything you've already uploaded.
++ [x] Allow a new upload to combine with the existing uploads.
++ [x] Allow uploading multiple files at once.
 
 `UploadManager`'s `load()` function can take more than one file path, and the result is a `Statement` object that contains zero or more `Upload` objects: https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/97899a7f254ab31cf31e79b491b8768dd22d5d5d/test/phpunit/Upload/UploadManagerTest.php#L30-L42
 
