@@ -20,7 +20,7 @@ Planning the first piece of concrete code to develop.
 
 # 7/11/2022
 
-3h @g105b
+3h development @g105b
 
 1200: set up a new project and lay out the skeleton file structure for the first tests.
 1215: class planning.
@@ -76,6 +76,8 @@ That's enough for today. Will catch up with Biff soon.
 
 1h @richardbirkin
 
+1h5m planning @richardbirkin
+
 A 30 min call with Grantify to assess eligibility for a UK Smart Grant. Signs point to Yes. However, I wasn't aware that Grantify was a commercial operation and their assist with applications is very costly. Will look into how complex the application process is and judge whether we can do it, and maybe get a freelancer for a day to proof read and improve.
 
 Setup a follow up call with Grantify for later this week but feel like it will be me saying we don't wish to take it further with them at this time.
@@ -83,3 +85,23 @@ Setup a follow up call with Grantify for later this week but feel like it will b
 Spent 30 mins adding PRS Distribution Statement header row definitions. Greg had called me earlier in the week to ask about Amounts, Shares and Currencies. So I thought I'd put my answers in the wiki and do the rest of the cols while I was at it. Still a work in progress as there are many columns.
 
 Quick 5 minute call with Greg to relay the results of the Grantify call.
+
+# 9/11/2022
+
+??? development @g105b
+
+1800: I'm going to simplify the tests we have so far, so the CSV content is stored within files in the `test/files` directory. That way, we have a bunch of fake files to use, rather than the content being supplied directly in the unit tests and most importantly, these files can be uploaded into the web interface by the Behat tests.
+
+Here's an example CSV file with the bare minimum for testing: https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/658e366cb6a13f94b659b42ef117a2e1f23c764e/test/files/prs-simple-3-songs.csv
+
+And the updated unit tests pass: https://github.com/SuperHyperInstantFutureTime/Trackshift/actions/runs/3430639551
+
+1810: The first Behat scripts need to be added to the repository, for testing anonymous usage in the browser...
+
+Here is the first Behat test: https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/fb79fda92e4860090043df78dfad59f828c3cf26/test/behat/features/anonymous-user.feature - it can be run locally, but I need to look at how to get Behat running within our Github Actions test runs. I'll take a look at that next week.
+
+For now, I need to actually add some value: I'm going to make it add multiple PRS statements. Here's a checklist:
+
++ [ ] Add a "clear" button to the webpage, to wipe out anything you've already uploaded.
++ [ ] Allow a new upload to combine with the existing uploads.
++ [ ] Allow uploading multiple files at once.
