@@ -123,3 +123,5 @@ The new `Statement` object will have a `clear()` function that will delete all o
 1910: [Here's the end-test for the latest feature](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/3699fd508400efda075e5f7d1867450806480e2f/test/behat/features/upload-prs.feature#L14-L27)
 
 And a sign-off screen recording of it in action: 
+
+![Peek 2022-11-09 19-15](https://user-images.githubusercontent.com/358014/200921193-ac22dd18-78ed-46fa-862b-935dab7415c4.gif)
