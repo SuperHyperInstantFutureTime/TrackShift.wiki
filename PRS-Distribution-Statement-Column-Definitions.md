@@ -102,4 +102,41 @@ e.g. _Netflix (2-4T18)_
 
 ### Broadcast Region
 
+Combined with the **Prod Header**, this gives us information about the region and channel that the broadcast was consumed on. 
+
+e.g. _BBC Lifestyle Africa, BBC1 Network, TV3 Denmark, Channel 5, Channel 5+24_ 
+
+### Production ID
+
+When a TV programme gets made and a [cue sheet](https://www.prsformusic.com/-/media/files/prs-for-music/membership/newsletters/newsletter-may-2012/cue-sheets-simple-guide-to-cue-sheets-draft-for-member-discussions-25052012) is submitted to PRS, the production will have a ten-digit ID number
+
+e.g. 7712942508
+
+This will stay the same for the production regardless of the **Broadcast Region**.
+
+### Number of Perfs
+
+The number of times the work was performed to generate the amount of royalties. 
+
+e.g. number of streams, number of plays (of a TV programme)
+
+### Duration
+
+How much of the work was used to generate the royalty. 
+
+If this is a stream, this will probably be blank because to count as a stream a user must play 30s or more of the work. 
+
+If this is a TV usage, it will be the amount of the work that was used (as recorded in the cue sheet) multiplied by the **Number of Perfs**.
+
+### IP1
+
+The first listed owner of the copyright of the work. 
+
+e.g. Birkin Richard John
+
+It's fairly inconsistent though, even though it always points to the same account. In mine I appear as: 
+
+- Birkin Richard John
+- Birkin Richard
+- Richard John Birkin
 
