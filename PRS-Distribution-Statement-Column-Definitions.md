@@ -91,3 +91,15 @@ For a television usage it would be the same as the start date (maybe unless the 
 For online streaming it would the the close of the reporting period. 
 
 ### Prod Header
+
+Some more detail about the usage. I believe that the title of this column comes from 'Production Header' as, when the **Usage Summary** is _Television_, you get a programme title. 
+
+e.g. _Harry and Meghan: A Love Story_
+
+When the **Usage Summary** is _Overseas_, you get some kind of programmer data which may be a result of Overseas production header data being organised differently.
+
+e.g. _Netflix (2-4T18)_
+
+### Broadcast Region
+
+
