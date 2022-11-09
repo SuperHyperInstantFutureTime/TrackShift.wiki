@@ -107,3 +107,5 @@ For now, I need to actually add some value: I'm going to make it add multiple PR
 + [ ] Allow uploading multiple files at once.
 
 `UploadManager`'s `load()` function can take more than one file path, and the result is a `Statement` object that contains zero or more `Upload` objects: https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/97899a7f254ab31cf31e79b491b8768dd22d5d5d/test/phpunit/Upload/UploadManagerTest.php#L30-L42
+
+The new `Statement` object will have a `clear()` function that will delete all of the contained Uploads, which means the `UploadManager` or `Upload` needs a `delete()` function. Implementing now...
