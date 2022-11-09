@@ -47,3 +47,21 @@ One of a selection of categories that describes how a tune was used in order to 
 e.g. Online, Overseas, Music Supply Services, Radio, Television.
 
 Complete list and definitions TBD.
+
+### Un-Notified Flag
+
+Yet to see anything here. TBC.
+
+### Work Title
+
+The title of the tune as registered with PRS. e.g. _Dead Beat_
+
+### Amount (performance revenue)
+
+Amount earned for the performance of the <work title> detailed in this row. Given in £ for GBP. Often fractions of pence e.g. _0.0224_
+
+Note: The amount here has no currency, but it is assumed that it is the currency which the user gets paid in since the total of this column matches with the amount that hits the user's bank account.
+
+### Share
+
+
