@@ -64,4 +64,9 @@ Note: The amount here has no currency, but it is assumed that it is the currency
 
 ### Share
 
+Percentage of the Work owned by the recipient of the Amount detailed in this row.
+
+The **Amount** is given to the **User** for this **Share** of the **Work**.
+
+e.g. if the Amount is £1.00 for a 50% Share, then the total earned from that Usage would be £2.00, and the other £1.00 would appear on the royalty statement of whoever owns the other 50%. 
 
