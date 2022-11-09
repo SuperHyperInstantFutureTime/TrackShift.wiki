@@ -130,7 +130,7 @@ If this is a TV usage, it will be the amount of the work that was used (as recor
 
 ### IP1
 
-The first listed owner of the copyright of the work. 
+The first listed owner of the copyright (or percentage) of the work. 
 
 e.g. Birkin Richard John
 
@@ -139,4 +139,41 @@ It's fairly inconsistent though, even though it always points to the same accoun
 - Birkin Richard John
 - Birkin Richard
 - Richard John Birkin
+
+Although IP1 is always me in my PRS Statements, it is not always the case that IP1 is the user.
+
+It can also be a company e.g. _Abbey Road Masters, Atmostphere Music Ltd, Sound Pocket Music_ 
+
+### IP2
+
+Another owner of the copyright (or percentage) of the work.
+
+See IP1. 
+
+### IP3
+
+Another owner of the copyright (or percentage) of the work.
+
+See IP1.
+
+### IP4
+
+Another owner of the copyright (or percentage) of the work.
+
+See IP1.
+
+Note: there may be more than 4 owners of the copyright of the work, but only 4 are included in Statements.
+
+### Tunecode
+
+The PRS-specific code for the work. 
+
+Note: A work can have multiple Tunecodes. Whenever a copyright holder changes some data for the work e.g. switching Publisher, PRS will generate a new Tunecode. 
+
+In this way, any future royalties will be distributed to the new publisher, and any old royalties that have come in since the change will be given to the old publisher. Supposedly. 
+
+This needs verifying.
+
+### ISWC
+
 
