@@ -113,3 +113,7 @@ For now, I need to actually add some value: I'm going to make it add multiple PR
 `UploadManager`'s `load()` function can take more than one file path, and the result is a `Statement` object that contains zero or more `Upload` objects: https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/97899a7f254ab31cf31e79b491b8768dd22d5d5d/test/phpunit/Upload/UploadManagerTest.php#L30-L42
 
 The new `Statement` object will have a `clear()` function that will delete all of the contained Uploads, which means the `UploadManager` or `Upload` needs a `delete()` function. [Implementing this test now](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/0a308c38661d913b5ae87383d606631e829c9b42/test/phpunit/Usage/StatementTest.php#L26-L36)...
+
+1900: Functionality is complete, now to test it in a web browser.
+
+[Here's the first new Behat test](https://github.com/SuperHyperInstantFutureTime/Trackshift/blob/3a4d2e1880921a076cc2705e99eba3ed74e5c274/test/behat/features/upload-prs.feature#L6-L12)
