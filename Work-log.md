@@ -1,3 +1,6 @@
+### Note: The wiki isn't the best place for the work log, so I've added [a work log discussion topic](https://github.com/SuperHyperInstantFutureTime/Trackshift/discussions/categories/work-log) for this purpose. I'll close this page down once the logs are moved over.
+
+
 # 6/10/2022
 
 3h pub @g105b @richardbirkin
