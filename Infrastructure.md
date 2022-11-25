@@ -27,4 +27,4 @@ There's nothing wrong with starting with point 1 and adding extra steps when req
 
 ## Future planning
 
-// TODO: Ongoing document to timestamp when infrastructure changes, with what, why and how.
+// TODO: Ongoing document to timestamp when infrastructure changes, with what, how and why.
