@@ -24,3 +24,7 @@ There's nothing wrong with starting with point 1 and adding extra steps when req
 ## Deployment pipeline
 
 // TODO: 1) Push, 2) Github Actions, 3) deploy master to dev server/releases to live server, 4) smoke test, 5) post-deploy actions
+
+## Future planning
+
+// TODO: Ongoing document to timestamp when infrastructure changes, with what, why and how.
