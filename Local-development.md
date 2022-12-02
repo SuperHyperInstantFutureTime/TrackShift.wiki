@@ -2,9 +2,9 @@ This project, and the tools it's built on, are all open source, so anyone could 
 
 Contents: 
 
-+ Apple Mac
-+ Linux
-+ Windows
++ [Apple Mac](#apple-mac)
++ [Linux](#linux)
++ [Windows](#windows)
 
 Apple Mac
 ---------
@@ -58,3 +58,11 @@ If you make any changes to the code, run the tests before committing anything:
 + Behavioural tests: `./vendor/bin/behat -c test/behat/behat.yml`
 
 Finally, have tremendous fun and try to leave a glowing memory through the work you do.
+
+### Linux
+
+// TODO.
+
+### Windows
+
+// TODO - nobody I know uses Windows, but it would be nice to document the process, just to ensure everything is built solidly and can run anywhere.
