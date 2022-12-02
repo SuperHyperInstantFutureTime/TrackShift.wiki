@@ -26,6 +26,10 @@ Interestingly, because Mac doesn't have any package management system, brew is j
 
 #### Install dependency management tools
 
+Composer is the tool used in the PHP world to install and manage third party dependencies, for example PHPUnit, Behat, WebEngine are all dependencies, and they too have their own list of dependencies. Composer handles installing them all for you.
+
+NPM is the JavaScript ecosystem version of Composer, but it comes with a lot of baggage, so someone has kindly created "NVM" to manage the node versions, installing things locally so you can easily wipe the slate clean.
+
 + https://getcomposer.org/
 + Single-line composer install: 
 `curl https://raw.githubusercontent.com/composer/getcomposer.org/76a7060ccb93902cd7576b67264ad91c8a2700e2/web/installer | php && sudo mv composer.phar /usr/local/bin/composer && echo “export PATH=$HOME/.composer/vendor/bin:$PATH” >> ~/.bash_profile`
@@ -35,8 +39,8 @@ Interestingly, because Mac doesn't have any package management system, brew is j
 
 In a new terminal (old one might not have been updated to see the new PATHs):
 
-+ `gt` command: `composer global require phpgt/gtcommand`
-+ npm: `nvm install v18.12.1`
++ `gt` command: `composer global require phpgt/gtcommand` - `gt` is the command you use to interact with php.gt/webengine
++ npm: `nvm install v18.12.1` NPM is the node package manager, used to install sass and webpack, which in turn manage any CSS and JS bundling required
 + sass, web pack: `npm -g install sass webpack webpack-cli`
 
 #### Get the code
