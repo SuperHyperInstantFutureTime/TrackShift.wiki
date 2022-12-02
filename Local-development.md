@@ -13,25 +13,25 @@ Apple Mac
 
 This setup guide was tested on a 2012 Macbook Air.
 
-1. Install the package manager. Took about 5 mins.
+#### Install the package manager. Took about 5 mins.
 
 + https://brew.sh/ - copy paste installation into terminal
 + If needed, uninstall first - and I had to manually remove some dirs: `rm -rf /usr/local/etc/php && rm -rf /usr/local/{.git,.gitignore,.travis.yml,CODEOF*,CONTRIBUTING*}`
 
-2. Actually install PHP! Took about 10 mins.
+#### Actually install PHP! Took about 10 mins.
 
 + `brew install php`
 
 Interestingly, because Mac doesn't have any package management system, brew is just a friendly wrapper to compiling the source code of PHP yourself.
 
-3. Install dependency management tools
+#### Install dependency management tools
 
 + https://getcomposer.org/
 + Single-line composer install: 
 `curl https://raw.githubusercontent.com/composer/getcomposer.org/76a7060ccb93902cd7576b67264ad91c8a2700e2/web/installer | php && sudo mv composer.phar /usr/local/bin/composer && echo “export PATH=$HOME/.composer/vendor/bin:$PATH” >> ~/.bash_profile`
 + NVM (https://github.com/nvm-sh/nvm): `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash`
 
-4. Install tools using dependency management
+#### Install tools using dependency management
 
 In a new terminal (old one might not have been updated to see the new PATHs):
 
@@ -39,7 +39,7 @@ In a new terminal (old one might not have been updated to see the new PATHs):
 + npm: `nvm install v18.12.1`
 + sass, web pack: `npm -g install sass webpack webpack-cli`
 
-5. Get the code
+#### Get the code
 
 I use `~/Code` for my root projects directory, then each org has its own subdir, like `~/Code/SuperHyperInstantFutureTime` or whatever. Create the dir where you want to code to go, then:
 
@@ -50,7 +50,7 @@ I use `~/Code` for my root projects directory, then each org has its own subdir,
 
 Then go to http://localhost:8080/ in your browser.
 
-6. Run tests
+#### Run tests
 
 If you make any changes to the code, run the tests before committing anything:
 
@@ -59,10 +59,12 @@ If you make any changes to the code, run the tests before committing anything:
 
 Finally, have tremendous fun and try to leave a glowing memory through the work you do.
 
-### Linux
+Linux
+-----
 
 // TODO.
 
-### Windows
+Windows
+-------
 
 // TODO - nobody I know uses Windows, but it would be nice to document the process, just to ensure everything is built solidly and can run anywhere.
