@@ -1,5 +1,11 @@
 This project, and the tools it's built on, are all open source, so anyone could follow this guide to get Trackshift running locally. In fact, that's encouraged! We'd love to hear how far people get, and if they fancy making any changes, pull requests are welcome.
 
+Contents: 
+
++ Apple Mac
++ Linux
++ Windows
+
 Apple Mac
 ---------
 
