@@ -1,7 +1,7 @@
 Apple Mac
 ---------
 
-### PHP setup
+### PHP setup
 
 This setup guide was tested on a 2012 Macbook Air.
 
