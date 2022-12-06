@@ -13,6 +13,8 @@ Apple Mac
 
 This setup guide was tested on a 2012 Macbook Air.
 
+You will need to install a massive Xcode update if you've never used your Mac for development. It'll take ages, and I don't think there's any way of getting around it, even if you never plan on using Xcode.
+
 #### Install the package manager. Took about 5 mins.
 
 + https://brew.sh/ - copy paste installation into terminal
