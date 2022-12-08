@@ -1,3 +1,5 @@
+# PRS Distribution Statement Column Definitions
+
 ### Record Number
 
 The row number of the Performance data within this Statement. 
@@ -261,145 +263,145 @@ The header rows are:
 ## Definitions
 
 
-**Label Name**
+### Label Name
 
 The name of the record label.
 e.g. Time Travel Opps
 
-**Artist Name**
+### Artist Name
 
 The name of the artist.
 e.g. Richard J. Birkin
 
-**Release title**
+### Release title
 
 The name of the release (album title, single title, EP title)
 e.g. Twinklebox
 
-**UPC**
+### UPC
 
 Universal Product Code.
 e.g. 3614599295791
 
-**Delivered UPC**
+### Delivered UPC
 
 Unsure why this is repeated. Assuming that in some cases Believe will use their own UPC above, and put the one they were given here.
 e.g. 3614599295791
 
-**Release Catalog nb**
+### Release Catalog nb
 
 I had asterisks in my catalogue numbers. 
 e.g. TTO*11
 
 Other examples are, TG141CD (Touch and Go CD release 141 (the first Shellac album)
 
-**Release Producer**
+### Release Producer
 
 I put the label name here. I can't remember why. This could be a person's name like Rick Rubin.
 e.g. Time Travel Opps
 
-**Track title**
+### Track title
 
 The title of the tune.
 e.g. Twinklebox
 
-**ISRC**
+### ISRC
 
 International Standard Recording Code. Probably the most important bit of data for us to link with the tune as it appears in PRS statements.
 e.g. GB-LE8-11-00002
 
-**Delivered ISRC**
+### Delivered ISRC
 
 Same assumption as with the Delivered UPC above.
 e.g. GB-LE8-11-00002
 
-**Track Catalog nb**
+### Track Catalog nb
 
 The catalogue number of the track. In case it's different than the catalogue number of the release.
 e.g. TTO*11
 
-**Track Producer**
+### Track Producer
 
 The track producer in case it's different to the producer of the release.
 e.g. Time Travel Opps
 
-**Release type**
+### Release type
 
+Can be music or video.
 e.g. Music release
 
-**CSV_SONG_VERSION**
+### CSV_SONG_VERSION
 
 In the case that this is a different version of an existing tune. e.g. a remix, remaster or instrumental.
 e.g. Haiku Salut Remix
 
-**CSV_SONG_REMIXER**
+### CSV_SONG_REMIXER
 
 The person/artist who did the remix if it is a remix. 
 e..g Haiku Salut
 
-**Reporting month**
+### Reporting month
 
 Format YYYY-MM-DD
 e.g. 2019-01-01
 
-**Sales Month**
+### Sales Month
 
 Format YYYY-MM-DD
 e.g. 2019-01-01
 
-**Platform**
+### Platform
 
 Where the usage took place.
 e.g. Facebook / Instagram
 
-**Country / Region**
+### Country / Region
 
 e.g. Worldwide
 
-**Sales Type**
+### Sales Type
 
 The type of activity that generated the income.
 e.g. Stream
 
-**Streaming Subscription Type**
+### Streaming Subscription Type
 
 I don't have anything for this as far as I can see from my data.
 
-**Quantity**
+### Quantity
 
 The amount of times it was streamed/sold.
 e.g. 1
 
-**Client Payment Currency**
+### Client Payment Currency
 
 The currency that the income was received by Believe in.
 e.g. EUR
 
-**Unit Price**
+### Unit Price
 
 The price of the sale/stream.
 e.g. 0.001997
 
-**Mechanical Fee**
+### Mechanical Fee
 
 In the case of physical sales, the fee that should be applied. I don't have anything for this as I haven't done physical distribution with Believe.
 e.g. 0.000000
 
-**Gross Revenue**
+### Gross Revenue
 
 e.g. 0.001997140200000
 
-**Client share rate**
+### Client share rate
 
 Percentage as decimal. Typically digital vendors take a 30% cut.
 e.g. 0.7
-
-**Net Revenue**
+### Net Revenue
 
 _Gross revenue_ multiplied by _Client share rate_.
 e.g. 0.001397998140000
 
-**Withholding Tax**
+### Withholding Tax
 
 e.g. 0.0000000000000000000000000000000000
 
