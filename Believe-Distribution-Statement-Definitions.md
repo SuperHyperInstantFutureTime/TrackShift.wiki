@@ -21,50 +21,64 @@ The header rows are:
 
 **Label Name**
 
+The name of the record label.
 e.g. Time Travel Opps
 
 **Artist Name**
 
+The name of the artist.
 e.g. Richard J. Birkin
 
 **Release title**
 
+The name of the release (album title, single title, EP title)
 e.g. Twinklebox
 
 **UPC**
 
+Universal Product Code.
 e.g. 3614599295791
 
 **Delivered UPC**
 
+Unsure why this is repeated. Assuming that in some cases Believe will use their own UPC above, and put the one they were given here.
 e.g. 3614599295791
 
 **Release Catalog nb**
 
+I had asterisks in my catalogue numbers. 
 e.g. TTO*11
+
+Other examples are, TG141CD (Touch and Go CD release 141 (the first Shellac album)
 
 **Release Producer**
 
+I put the label name here. I can't remember why. This could be a person's name like Rick Rubin.
 e.g. Time Travel Opps
 
 **Track title**
 
+The title of the tune.
 e.g. Twinklebox
 
 **ISRC**
 
+International Standard Recording Code. Probably the most important bit of data for us to link with the tune as it appears in PRS statements.
 e.g. GB-LE8-11-00002
 
 **Delivered ISRC**
 
+Same assumption as with the Delivered UPC above.
 e.g. GB-LE8-11-00002
 
 **Track Catalog nb**
 
+The catalogue number of the track. In case it's different than the catalogue number of the release.
 e.g. TTO*11
 
 **Track Producer**
 
+The track producer in case it's different to the producer of the release.
 e.g. Time Travel Opps
 
 **Release type**
@@ -73,18 +87,25 @@ e.g. Music release
 
 **CSV_SONG_VERSION**
 
+I don't have anything for this.
+
 **CSV_SONG_REMIXER**
+
+I don't have anything for this .
 
 **Reporting month**
 
+Format YYYY-MM-DD
 e.g. 2019-01-01
 
 **Sales Month**
 
+Format YYYY-MM-DD
 e.g. 2019-01-01
 
 **Platform**
 
+Where the usage took place.
 e.g. Facebook / Instagram
 
 **Country / Region**
@@ -93,6 +114,7 @@ e.g. Worldwide
 
 **Sales Type**
 
+The type of activity that generated the income.
 e.g. Stream
 
 **Streaming Subscription Type**
