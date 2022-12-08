@@ -87,11 +87,13 @@ e.g. Music release
 
 **CSV_SONG_VERSION**
 
-I don't have anything for this.
+In the case that this is a different version of an existing tune. e.g. a remix, remaster or instrumental.
+e.g. Haiku Salut Remix
 
 **CSV_SONG_REMIXER**
 
-I don't have anything for this .
+The person/artist who did the remix if it is a remix. 
+e..g Haiku Salut
 
 **Reporting month**
 
@@ -119,20 +121,26 @@ e.g. Stream
 
 **Streaming Subscription Type**
 
+I don't have anything for this as far as I can see from my data.
+
 **Quantity**
 
+The amount of times it was streamed/sold.
 e.g. 1
 
 **Client Payment Currency**
 
+The currency that the income was received by Believe in.
 e.g. EUR
 
 **Unit Price**
 
+The price of the sale/stream.
 e.g. 0.001997
 
 **Mechanical Fee**
 
+In the case of physical sales, the fee that should be applied. I don't have anything for this as I haven't done physical distribution with Believe.
 e.g. 0.000000
 
 **Gross Revenue**
@@ -141,10 +149,12 @@ e.g. 0.001997140200000
 
 **Client share rate**
 
+Percentage as decimal. Typically digital vendors take a 30% cut.
 e.g. 0.7
 
 **Net Revenue**
 
+_Gross revenue_ multiplied by _Client share rate_.
 e.g. 0.001397998140000
 
 **Withholding Tax**
