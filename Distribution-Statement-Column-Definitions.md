@@ -293,6 +293,8 @@ e.g. 3614599295791
 I had asterisks in my catalogue numbers. 
 e.g. TTO*11
 
+_nb_ presumed to mean _nota bene_ i.e., note well.
+
 Other examples are, TG141CD (Touch and Go CD release 141 (the first Shellac album)
 
 ### Release Producer
@@ -319,6 +321,8 @@ e.g. GB-LE8-11-00002
 
 The catalogue number of the track. In case it's different than the catalogue number of the release.
 e.g. TTO*11
+
+_nb_ presumed to mean _nota bene_ i.e., note well.
 
 ### Track Producer
 
