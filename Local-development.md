@@ -34,7 +34,7 @@ NPM is the JavaScript ecosystem version of Composer, but it comes with a lot of 
 
 + https://getcomposer.org/
 + Single-line composer install: 
-`curl https://raw.githubusercontent.com/composer/getcomposer.org/76a7060ccb93902cd7576b67264ad91c8a2700e2/web/installer | php && sudo mv composer.phar /usr/local/bin/composer && echo "export PATH=$HOME/.composer/vendor/bin:$PATH" >> ~/.bash_profile`
+`curl https://raw.githubusercontent.com/composer/getcomposer.org/76a7060ccb93902cd7576b67264ad91c8a2700e2/web/installer | php && sudo mv composer.phar /usr/local/bin/composer && echo "export PATH=$HOME/.composer/vendor/bin:$PATH" >> ~/.zshrc` # Note one old Macs that use Bash, this last file should be `~/.bash_profile` instead
 + NVM (https://github.com/nvm-sh/nvm): `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.2/install.sh | bash`
 
 #### Install tools using dependency management
