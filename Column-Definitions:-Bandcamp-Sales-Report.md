@@ -14,7 +14,7 @@ or
 
 ### Item Type
 
-e.g. `album` - when a user downloads an album (group of tracks) product
+e.g. `album` - when a user downloads an album (group of tracks) or `track` when user purchases a single track.
 
 or 
 
@@ -24,7 +24,8 @@ or
 
 The name of the thing. 
 
-e.g. `A Lullaby Hum For Tired Streets` - the title of the album. 
+e.g. `A Lullaby Hum For Tired Streets` - the title of the `album`
+`After Catalunya` - the title of the `track`
 
 ### Artist
 
