@@ -38,3 +38,55 @@ The currency that the transaction between Bandcamp and the end user happened in.
 
 e.g. `USD` or `GBP`
 
+### Quantity
+
+How many of the item were in this purchase. 
+
+### Discount Code
+
+The discount code, if one was used. 
+
+### Sub Total
+
+The amount paid by the customer, before any deductions or taxes.
+
+### Seller Tax
+
+### Marketplace Tax
+
+### Shipping
+
+### Ship From Country Name
+
+### Transaction Fee
+
+### Fee Type
+
+### Item Total
+
+### Amount You Received
+
+### Bandcamp Transaction ID
+
+### Paypal Transaction ID
+
+### assessed revenue share
+
+### collected revenue share
+
+### balance of revenue share (GBP)
+
+### balance of revenue share (USD)
+
+### change to payout balance
+
+### payout balance (GBP)
+
+### payout balance (USD)
+
+### net amount
+
+### package
+
+### option
+
