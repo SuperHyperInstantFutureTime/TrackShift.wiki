@@ -52,6 +52,8 @@ The amount paid by the customer, before any deductions or taxes.
 
 ### Seller Tax
 
+Bandcamp gives the seller the option to charge tax on top of the item price, as opposed to paying tax out of the item price.
+
 ### Marketplace Tax
 
 ### Shipping
