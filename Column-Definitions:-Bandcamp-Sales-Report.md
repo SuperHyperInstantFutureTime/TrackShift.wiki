@@ -90,3 +90,53 @@ The amount paid by the customer, before any deductions or taxes.
 
 ### option
 
+### Item URL
+
+### SKU
+
+### Catalog Number
+
+### UPC
+
+### ISRC
+
+### Buyer Name
+
+### Buyer Email
+
+### Buyer Phone
+
+### Buyer Note
+
+### Ship To Name
+
+### Ship To Street
+
+### Ship To Street 2
+
+### Ship To City 
+
+### Ship To State
+
+### Ship To ZIP
+
+### Ship To Country
+
+### Ship To Country Code
+
+### Ship Date
+
+### Ship Notes
+
+### Country
+
+### Country Code
+
+### Region/State
+
+### City
+
+### Referrer
+
+### Referrer URL
+
