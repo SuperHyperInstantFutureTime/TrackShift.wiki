@@ -1,4 +1,6 @@
-Label user recieves a summary documents and a ZIP file with loads of CSVs in.
+## Context
+
+A label user recieves a summary documents and a ZIP file with loads of CSVs in.
 
 1. AccountName-artists.csv
 
@@ -22,7 +24,11 @@ Label user recieves a summary documents and a ZIP file with loads of CSVs in.
 7. AccountName-stores.csv
 > Sale Store Name | DSP | Currency | Sale Net Receipts | Reported Royalty
 
+## Conclusion
 
+It looks like royalty_extended.csv is the Master file with all the data from the other files. TrackShift would make the other files redundant anyway as they are just contextually linked data in a new sheet. 
+
+## Definitions
 
 
 
