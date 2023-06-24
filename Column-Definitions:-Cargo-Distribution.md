@@ -26,9 +26,84 @@ A label user recieves a summary documents and a ZIP file with loads of CSVs in.
 
 ## Conclusion
 
-It looks like royalty_extended.csv is the Master file with all the data from the other files. TrackShift would make the other files redundant anyway as they are just contextually linked data in a new sheet. 
+It looks like royalty_extended.csv (#6) is the Master file with all the data from the other files. TrackShift would make the other files redundant anyway as they are just contextually linked data in a new sheet. 
 
 ## Definitions
 
+**(Column A) Royalty ID**
+
+Number. Assuming this is the ID from the Cargo system as a whole, as they're not even nearly sequential for a single label.
+
+**(B) Asset ISRC** 
+
+**(C) Asset Title**
+
+**(D) Asset Version**
+
+**(E) Asset Artist**
+
+**(F) Asset Duration**
+
+**(G) Sale net receipts calculation** 
+
+**(H) Sale net receipts** 
+
+**(I) Contract deal term** 
+
+**(J) Contract Reference** 
+
+**(K) Reported Royalty**
+
+**(L) Asset/Product** 
+
+**(M) Territory** 
+
+**(N) Quantity**
+ 
+**(O) Sale Type** 
+
+**(P) Sale User Type** 
+
+**(Q) Sale Start date** 
+
+**(R) Sale End date** 
+
+**(S) Sale Store Name** 
+
+**(T) DSP** 
+
+**(U) Royalty Calculation Base** 
+
+**(V) Product Reference** 
+
+**(W) Asset Reference **
+
+**(X) Product Share** 
+
+**(Y) Asset Share** 
+
+**(Z) Exchange Rate** 
+
+**(AA) Currency** 
+
+**(AB) Product Title** 
+
+**(AC) Product Artist** 
+
+**(AD) Product UPC** 
+
+**(AE) Product Catalog Number** 
+
+**(AF) Product Label** 
+
+**(AG) Report Run ID** 
+
+**(AH) Report ID**
+ 
+**(AI) Sale ID**
+ 
+**(AJ) Statement Run ID** 
+
+**(AK) Statement Run Name**
 
 
