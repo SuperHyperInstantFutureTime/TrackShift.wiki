@@ -76,7 +76,7 @@ Number. Assuming this is the ID from the Cargo system as a whole, as they're not
 
 **(V) Product Reference** 
 
-**(W) Asset Reference **
+**(W) Asset Reference**
 
 **(X) Product Share** 
 
