@@ -1,5 +1,8 @@
 If helpful, this page will be a reference for music royalties terminology. WIP.
 
+![Screenshot 2023-07-25 at 13 56 40](https://github.com/SuperHyperInstantFutureTime/Trackshift/assets/115098450/8a4cf9a9-9c07-4708-aded-ee360b223235)
+
+
 Artist
 
 Back-End
