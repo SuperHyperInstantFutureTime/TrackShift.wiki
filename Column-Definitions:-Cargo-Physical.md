@@ -1,4 +1,8 @@
-An .xlsx file
+## Context
+
+Cargo are a physical distributor, meaning that they recieve LPs and CDs on a pallette from the pressing plant, and deal with warehousing and transport to get the items into shops (e.g. Rough Trade) and online stores (e.g. Norman Records).
+
+Delivered as an .xlsx file
 
 Naming convention:
 
