@@ -11,7 +11,15 @@ The sales reports are in .tsv format and are very large.
 
 **(A) Reporting Date**
 
+The date that the report was received. 
+
+YYYY-MM-DD
+
 **(B) Sale Month**
+
+The month that the usage happened. (DSPs report to distributors monthly)
+
+YYYY-MM
 
 **(C) Store**
 
