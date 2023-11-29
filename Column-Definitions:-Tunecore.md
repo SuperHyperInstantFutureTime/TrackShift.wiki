@@ -6,31 +6,69 @@ Tunecore is a digital distributor. Artists/Labels upload their music, artwork an
 
 **(A) Sales Period**
 
+When the sales happened. 
+
+YYYY-MM-DD
+
 **(B) Posted Date**
+
+When the sales were paid out.
+
+YYYY-MM-DD
 
 **(C) Store Name**
 
+The store the sales were paid from. 
+
+e.g. Apple Music
+
 **(D) Country Of Sale**
+
+The country where the sale was made. 
+
+e.g. RU, UK
 
 **(E) Artist**
 
+The artist.
+
 **(F) Release Type**
+
+Song / Album
 
 **(G) Release Title**
 
+The title of the parent product (e.g. the album)
+
 **(H) Song Title**
+
+The title of the song that was sold
 
 **(I) Label**
 
+The name of the record label as listed on Tunecore. 
+
 **(J) UPC**
+
+Universal Product Code of the parent product.
 
 **(K) Optional UPC**
 
+The user can enter their own UPC. So the previous one is maybe only for Tunecore's reference (TBC)
+
 **(L) TC song ID**
+
+The ID of the song in Tunecore.
 
 **(M) Optional ISRC**
 
+The International Standard Recording Code of the song.
+
 **(N) Sales Type**
+
+How the earning was created. 
+
+e.g. Streaming / Download
 
 **(O) # Units Sold**
 
