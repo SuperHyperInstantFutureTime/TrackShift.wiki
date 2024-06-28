@@ -1,0 +1,10 @@
+- [ ]  Bandcamp
+- [ ]  Distrokid
+- [ ]  Tunecore
+- [ ]  CD Baby
+- [ ]  Octiive
+- [ ]  Cargo (Physical)
+- [ ]  Cargo (Digital)
+- [ ]  Proper Music Distribution
+- [ ]  RouteNote
+- [ ]  Believe
