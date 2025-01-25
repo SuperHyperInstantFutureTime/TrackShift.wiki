@@ -51,3 +51,9 @@ That's all folks.
 RBJ additions:
 
 Upload.php requires the new upload class to be given a name to display in the Uploads table.
+
+Also I noticed that it needs some other things below `namespace`:
+
+`use DateTime;`
+`use SHIFT\TrackShift\Royalty\Currency;`
+`use SHIFT\TrackShift\Royalty\Money;`
