@@ -47,3 +47,7 @@ Usually the currency can be inferred from the contents of the rows, but if a sta
 ---
 
 That's all folks.
+
+RBJ additions:
+
+Upload.php requires the new upload class to be given a name to display in the Uploads table.
