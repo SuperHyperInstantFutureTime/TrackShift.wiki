@@ -54,6 +54,6 @@ Upload.php requires the new upload class to be given a name to display in the Up
 
 Also I noticed that it needs some other things below `namespace`:
 
-`use DateTime;`
-`use SHIFT\TrackShift\Royalty\Currency;`
-`use SHIFT\TrackShift\Royalty\Money;`
+`use DateTime;
+use SHIFT\TrackShift\Royalty\Currency;
+use SHIFT\TrackShift\Royalty\Money;`
