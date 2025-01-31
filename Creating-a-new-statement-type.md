@@ -44,16 +44,15 @@ To preload your statement, mark the class constant `REQUIRES_PRELOADING` to `tru
 
 Usually the currency can be inferred from the contents of the rows, but if a statement is _always_ in a certain currency, create a class constant of `CURRENCY_OVERRIDE` and set it to the three-letter currency code.
 
+6. Match the upload class with the file extension function
+
+In UploadReposity.php::detectUploadType match the class name to the appropriate function for each filetype. 
+
+e.g. for AWAL.csv go to `detectUploadTypeFromCsv` and perform the correct match (likely column headers)
+
+7. Make nice name for Uploads table
+
+Go to Upload::__construct and add class matched with friendly name.
+ 
 ---
 
-That's all folks.
-
-RBJ additions:
-
-Upload.php requires the new upload class to be given a name to display in the Uploads table.
-
-Also I noticed that it needs some other things below `namespace`:
-
-`use DateTime;
-use SHIFT\TrackShift\Royalty\Currency;
-use SHIFT\TrackShift\Royalty\Money;`
